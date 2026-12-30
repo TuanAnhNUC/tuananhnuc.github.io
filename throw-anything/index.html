@@ -79,7 +79,25 @@
      crossorigin="anonymous"></script>
   </div>
 </div>
+<p>1. Vấn đề và động cơ
 
+Dự án của nhóm tập trung nhiên cứu bài toán điều phối robot trong môi trog kho hang có nhiều biến động và rủi ro. Khi lựa chon nhiệm vụ, hệ thống cần cân nhắc nhiều vấn đề như thời gian di chuyển, chi phí năng lượng, tình trạng pin, tắc nghẽn, thời gian giao hàng và các sự cố bất thường. Vấn đề đặt ra là một mô hình dự đoán tốt trên dữ liệu kiểm định nhưng chưa chắc giúp hệ thống quyến định kinh tế tốt hơn. Đây là vấn dề quan trọng vì các lựa chọn nhiệm vụ không phù hợp có thể làm tăng chi phí vận hành và ảnh hưởng đến hiệu quả của toàn bộ robot
+
+2.  Ý tưởng và nhiên cứu liên quan
+
+Ý tưởng chính là kết hợp với cơ chế risk gating để đánh giá chi phí rủi ro của các lựa chọn nhiệm vụ. Nhóm xây dựng hai mô hình: FL-Obs dự đoán chi phí dựa trên các đặc trung quan sát được và FL-Lat dự đoán chi phí gia tăng liên quan đến các sự cố tiềm ẩn. Một cơ chế gate được sử dụng để kết hợp thông tin từ hại mô hình trước khi xếp hạng nhiệm vụ. Nghiên cứu kết thừa từ Federated learning như FedAvg, FadProx, học tăng cường như DQN và double-dqn, cùng các nghiên cứu về an toàn trong reinforcement learning. Tuy nhiên, dự án không triển khai Double-dqn
+
+3. Thiết kế và thực nghiệm
+
+Nhóm xây dựng môi trường mô phỏng bằng simpy, gồm 3 loại hình kho hàng và 6 địa điểm mô phỏng. Comditional difusion được sử dụng để tạo dữ liệu chuỗi sự cố, sau đó oracle và các bộ lọc dữ liệu kiểm tra tính hợp lệ của các kịch bản. Các mô hình federated learning được huấn luyện và đánh giá qua những kịch bản ghép cặp. Nhóm sử dụng chỉ số marginal economic loss (mel), trong đó giá trị thsspj hơn thể hiện tổn thất kinh tế thấp hơn. Ngoài ra nhóm còn đánh giá sai số dự đoán, khả năng phát hiện rủi ro ở các truongf hợp cự đoan, độ trễ và các chỉ số vận hành
+
+4. Kết quả và hạn chế
+
+Kết quả cho thấy FL-lat cải thiện sai số vòng consensus lên 256, với mse đạt 7.715x10^-5. Tuy nhiên, trong khả năng dự đoán các trường hợp rủi ro cao vẫn còn hạn chế. Trong 24 kịch bản đánh giá, cơ chế Full-v2 làm tăng tổn thất trung bình 403,34 Mel so với fl-obs. Phương pháp avstention giúp giảm tác hại so với cơ chế gating luôn bật, nhưng chưa chứng minh được lợi ích so với fl-obs. Phương pháp physical-greedy có kết quả kinh tế tốt nhất trong nhóm được so sánh. Hạn chế nghiên cứu là môi trường chỉ là mô phỏng, số lượng kịch bản đánh giá còn hạn chế và chưa có tập kiểm thử cuối độc lập
+
+5. đóng góp cá nhân
+
+Trong dự án tôi phụ trách: nghiên cứu tài liệu, xây dựng mô hình, lập trình một phần, thiết kế một số thí nghiệm, xây dựng nội dung slide. Công việc góp phần đua ra các tình huống, mà robot có thể gặp, so sánh được các kiểu thuật toán, xây dựng mã nguồn của dự án cùng với hổ trợ nhóm hoàn thiện quá trình nghiên cứu. Qua dự án tôi hiểu rỏ hơn về Federated learning, cách thiết kế thí nghiemj và tầm quan trong của việc đánh giá một mô hình AI dựa trên kết quả thực thế thay vì chỉ dựa vào dự đoán</p>
 <script src="script.js"></script>
 </body>
 </html>
