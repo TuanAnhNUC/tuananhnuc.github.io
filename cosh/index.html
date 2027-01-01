@@ -148,6 +148,49 @@ tr.selected td:first-child{box-shadow:inset 4px 0 var(--green)}
 <p id="tradeoff"></p>
 <p>100 lượt mỗi thuật toán, cùng seed 0–49 trên từng kho. Tỷ lệ giao tính các chuyến về cửa có hàng. So sánh thắng, hòa, thua theo điểm ròng trên cùng kho và seed. Ô xanh đánh dấu điểm và tỷ lệ giao cao nhất, tỷ lệ cháy và số đỉnh mở thấp nhất. Số đỉnh mở phản ánh khối lượng tìm kiếm, thời gian chạy còn tùy máy. 72 lượt bẫy minh họa được tính riêng.</p>
 </section>
+
+<section id="sources" class="card" style="margin-top:24px">
+  <div class="row pad"><h2>Mã nguồn & tài liệu tham khảo</h2><small>Liên kết tới repository gốc và các nguồn được trích dẫn trong COSH</small></div>
+  <div class="library" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;padding:18px">
+    <div>
+      <h3>Mã nguồn COSH</h3>
+      <a href="https://github.com/kieuducthien-art/COSH" target="_blank" rel="noopener">Repository COSH · GitHub ↗</a>
+      <a href="https://github.com/kieuducthien-art/COSH/tree/main/src" target="_blank" rel="noopener">src/ · lõi mô phỏng và thuật toán ↗</a>
+      <a href="https://github.com/kieuducthien-art/COSH/tree/main/experiments" target="_blank" rel="noopener">experiments/ · mã chạy thí nghiệm ↗</a>
+      <a href="https://github.com/kieuducthien-art/COSH/tree/main/configs" target="_blank" rel="noopener">configs/ · cấu hình kịch bản ↗</a>
+      <a href="https://github.com/kieuducthien-art/COSH/tree/main/tests" target="_blank" rel="noopener">tests/ · kiểm thử ↗</a>
+      <a href="https://github.com/kieuducthien-art/COSH/blob/main/pyproject.toml" target="_blank" rel="noopener">pyproject.toml · phụ thuộc và cấu hình ↗</a>
+    </div>
+    <div>
+      <h3>Kiến trúc & phương pháp</h3>
+      <a href="https://github.com/kieuducthien-art/COSH/blob/main/ARCHITECTURE.md" target="_blank" rel="noopener">Kiến trúc hệ thống ↗</a>
+      <a href="https://github.com/kieuducthien-art/COSH/blob/main/CAY_THUAT_TOAN.md" target="_blank" rel="noopener">Cây thuật toán ↗</a>
+      <a href="https://github.com/kieuducthien-art/COSH/blob/main/GIAI_PHAU.md" target="_blank" rel="noopener">Giải phẫu thuật toán ↗</a>
+      <a href="https://github.com/kieuducthien-art/COSH/blob/main/README.md" target="_blank" rel="noopener">README · hướng dẫn tái lập ↗</a>
+      <a href="https://github.com/kieuducthien-art/COSH/blob/main/NHAT_KY.md" target="_blank" rel="noopener">Nhật ký phát triển ↗</a>
+      <a href="https://github.com/kieuducthien-art/COSH/tree/main/docs/research" target="_blank" rel="noopener">Báo cáo nghiên cứu và giới hạn ↗</a>
+    </div>
+    <div>
+      <h3>Kết quả & thí nghiệm</h3>
+      <a href="https://github.com/kieuducthien-art/COSH/tree/main/results" target="_blank" rel="noopener">results/ · dữ liệu kết quả ↗</a>
+      <a href="https://github.com/kieuducthien-art/COSH/tree/main/notebooks" target="_blank" rel="noopener">notebooks/ · phân tích dữ liệu ↗</a>
+      <a href="https://github.com/kieuducthien-art/COSH/blob/main/docs/research/README.md" target="_blank" rel="noopener">Kết quả, giao thức và giới hạn ↗</a>
+      <a href="https://github.com/kieuducthien-art/COSH/blob/main/docs/research/diagnosis.md" target="_blank" rel="noopener">Chẩn đoán đối chứng kỳ trước ↗</a>
+      <a href="https://github.com/kieuducthien-art/COSH/blob/main/experiments/export_replays.py" target="_blank" rel="noopener">export_replays.py · tạo dữ liệu phát lại ↗</a>
+      <a href="https://github.com/kieuducthien-art/COSH/blob/main/docs/simulation.js" target="_blank" rel="noopener">simulation.js · trình phát kịch bản ↗</a>
+    </div>
+    <div>
+      <h3>Nguồn dữ liệu & giấy phép</h3>
+      <a href="https://doi.org/10.24432/C5BW33" target="_blank" rel="noopener">UCI Online Retail · Chen (2015) ↗</a>
+      <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">Creative Commons Attribution 4.0 ↗</a>
+      <a href="https://github.com/wheresryan22/anatomy/tree/1482e8469b0a9e0d8cc18ea2740a01423d29ae80" target="_blank" rel="noopener">Anatomy · nguồn mô hình 3D được ghi nhận ↗</a>
+      <a href="https://github.com/kieuducthien-art/COSH/blob/main/LICENSE-anatomy.txt" target="_blank" rel="noopener">Giấy phép MIT cho Anatomy ↗</a>
+      <a href="https://github.com/kieuducthien-art/COSH/blob/main/configs/research-linux.txt" target="_blank" rel="noopener">Danh sách môi trường nghiên cứu ↗</a>
+    </div>
+  </div>
+  <p class="caption" style="padding:0 18px 16px">Các số liệu và kết luận được trình bày ở đây là kết quả mô phỏng. Nguồn UCI được dùng để hiệu chuẩn nhịp đơn theo giờ và ngày; không phải dữ liệu vận hành trực tiếp của kho.</p>
+</section>
+
 </main>
 <script src="https://kieuducthien-art.github.io/COSH/replays.js?v=4"></script>
 <script src="simulation.js?v=5"></script>
